@@ -73,12 +73,6 @@ Single-column adaptive layout tested at `390×844` with horizontally scrollable 
   <img src="./docs/images/mobile-overview.png" alt="Mobile responsive view of HemaSpectra" width="320" />
 </p>
 
-### 7. Original Reference Infographic
-Source visual brief inspiring the 4-panel figure structure on the Overview screen.
-
-<p align="center">
-  <img src="./docs/images/reference-infographic.jpg" alt="Original reference infographic for Bloodstain Age Estimation Using AI" width="360" />
-</p>
 
 ---
 

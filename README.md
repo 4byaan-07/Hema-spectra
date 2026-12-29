@@ -1,4 +1,6 @@
 # HemaSpectra — Bloodstain Age Estimation Using Spectral Regression
+▶️ **Live demo:** https://hemaspectra.vercel.app
+
 
 An interactive forensic spectroscopy and machine-learning research workbench exploring whether controlled **spectral reflectance** measurements can estimate elapsed time since bloodstain deposition — complete with preprocessing overlays, leak-free grouped cross-validation, hyperparameter tuning, subgroup error audits, CSV import/export, and a dynamically generated Python `scikit-learn` script.
 
